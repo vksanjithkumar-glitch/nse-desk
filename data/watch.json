@@ -1,0 +1,23 @@
+{
+  "note": "Symbols the price job tracks. Add a symbol here to get its price in the app. 'yahoo' lists ticker spellings to try in order.",
+  "indices": {"NIFTY 50": "^NSEI", "SENSEX": "^BSESN", "NIFTY BANK": "^NSEBANK", "INDIA VIX": "^INDIAVIX"},
+  "stocks": {
+    "AFFORDABLE": ["AFFORDABLE.NS", "541402.BO"],
+    "BEL": ["BEL.NS"],
+    "CGPOWER": ["CGPOWER.NS"],
+    "FRACTAL": ["FRACTAL.NS"],
+    "GVT&D": ["GVT&D.NS", "GVTD.NS", "522275.BO"],
+    "NETWEB": ["NETWEB.NS"],
+    "SBIN": ["SBIN.NS"],
+    "SONACOMS": ["SONACOMS.NS"],
+    "UNOMINDA": ["UNOMINDA.NS"],
+    "APLAPOLLO": ["APLAPOLLO.NS"],
+    "APLLTD": ["APLLTD.NS"],
+    "GAIL": ["GAIL.NS"],
+    "ENRIN": ["ENRIN.NS"],
+    "GABRIEL": ["GABRIEL.NS"],
+    "FEDERALBNK": ["FEDERALBNK.NS"],
+    "LODHA": ["LODHA.NS"],
+    "COFORGE": ["COFORGE.NS"]
+  }
+}

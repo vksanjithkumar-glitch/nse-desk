@@ -1,0 +1,69 @@
+{
+ "updated": "11 Dec 2026, 11:01 AM IST",
+ "stocks": {
+  "AFFORDABLE": {
+   "price": 211.8,
+   "chgPct": null,
+   "time": "11 Dec, 11:01 AM"
+  },
+  "BEL": {
+   "price": 419,
+   "chgPct": null,
+   "time": "11 Dec, 11:01 AM"
+  },
+  "CGPOWER": {
+   "price": 786.8,
+   "chgPct": null,
+   "time": "11 Dec, 11:01 AM"
+  },
+  "FRACTAL": {
+   "price": 852.7,
+   "chgPct": null,
+   "time": "11 Dec, 11:01 AM"
+  },
+  "GVT&D": {
+   "price": 4139,
+   "chgPct": null,
+   "time": "11 Dec, 11:01 AM"
+  },
+  "NETWEB": {
+   "price": 4314.9,
+   "chgPct": null,
+   "time": "11 Dec, 11:01 AM"
+  },
+  "SBIN": {
+   "price": 1124.4,
+   "chgPct": null,
+   "time": "11 Dec, 11:01 AM"
+  },
+  "SONACOMS": {
+   "price": 975.15,
+   "chgPct": null,
+   "time": "11 Dec, 11:01 AM"
+  },
+  "UNOMINDA": {
+   "price": 1408,
+   "chgPct": null,
+   "time": "11 Dec, 11:01 AM"
+  }
+ },
+ "indices": {
+  "NIFTY 50": {
+   "price": 25665.25,
+   "chgPct": -0.21
+  },
+  "SENSEX": {
+   "price": 83678.76,
+   "chgPct": -0.19
+  },
+  "NIFTY BANK": {
+   "price": 63708.55,
+   "chgPct": -0.25
+  },
+  "INDIA VIX": {
+   "price": 15.01,
+   "chgPct": 3.37
+  }
+ },
+ "errors": []
+}

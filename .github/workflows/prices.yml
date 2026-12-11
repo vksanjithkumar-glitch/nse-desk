@@ -1,0 +1,27 @@
+name: Update prices
+on:
+  schedule:
+    # Every 10 minutes, 9:00 am to 3:50 pm IST, Monday to Friday (GitHub may run a few minutes late)
+    - cron: "*/10 3-10 * * 1-5"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: prices
+  cancel-in-progress: false
+jobs:
+  prices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/fetch_prices.py
+      - name: Commit prices
+        run: |
+          git config user.name "price-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/prices.json
+          git diff --cached --quiet || (git commit -m "Update prices" && git push)

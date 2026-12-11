@@ -1,0 +1,305 @@
+{
+ "updated": "11 Dec 2026",
+ "names": {
+  "AFFORDABLE": "Affordable Robotic & Automation",
+  "BEL": "Bharat Electronics",
+  "CGPOWER": "CG Power and Industrial Solutions",
+  "FRACTAL": "Fractal Analytics",
+  "GVT&D": "GE Vernova T&D India",
+  "NETWEB": "Netweb Technologies",
+  "SBIN": "State Bank of India",
+  "SONACOMS": "Sona BLW Precision Forgings",
+  "UNOMINDA": "Uno Minda"
+ },
+ "signals": {
+  "AFFORDABLE": {
+   "view": "Hold",
+   "reasons": [
+    "Sep quarter was strong: revenue and profit both up about 55% from a year ago.",
+    "New robotic welding orders on 24 Nov, and promoters raised their stake to 45.7%.",
+    "Small company, so the price can swing hard both ways."
+   ],
+   "levels": "52-week range about ₹120 to ₹239."
+  },
+  "BEL": {
+   "view": "Hold, add on dips",
+   "reasons": [
+    "Defence PSU with a steady flow of new orders and a large order book.",
+    "Sep quarter net profit about ₹1,540 Cr on sales of about ₹7,328 Cr.",
+    "Price is mid-range for the year, so no urgency either way."
+   ],
+   "levels": "52-week range ₹355 to ₹473. Dips toward ₹380–400 have been better entry points."
+  },
+  "CGPOWER": {
+   "view": "Hold, wait",
+   "reasons": [
+    "Business is growing: Sep quarter profit ₹412 Cr vs ₹313 Cr in the June quarter; its chip plant started production in July.",
+    "But it is expensive (P/E about 92 vs sector 26), so it falls harder when markets are nervous.",
+    "Wait for the market to calm before buying more."
+   ],
+   "levels": "52-week range ₹526 to ₹981."
+  },
+  "FRACTAL": {
+   "view": "Hold",
+   "reasons": [
+    "India's first listed pure-play AI company; Sep quarter sales about ₹956 Cr, profit about ₹81 Cr.",
+    "New CFO took charge in October. IT stocks are weak on global AI worries.",
+    "Small position, roughly at your buy price."
+   ],
+   "levels": "52-week range ₹696 to ₹1,118."
+  },
+  "GVT&D": {
+   "view": "Hold",
+   "reasons": [
+    "Won a very large Power Grid HVDC project in November (whole project reported near ₹13,000 Cr).",
+    "Sep quarter net profit about ₹431 Cr, up strongly from a year ago.",
+    "Fell with power and AI-linked stocks after the Dow's 3% drop. High valuation (P/E about 77) means big swings."
+   ],
+   "levels": "52-week range ₹2,523 to ₹5,650; about 27% below its high."
+  },
+  "NETWEB": {
+   "view": "Watch closely",
+   "reasons": [
+    "Makes AI servers, so it is directly hit by the current global worry over AI spending.",
+    "Raised ₹1,200 Cr in August at ₹4,790 a share, above today's price. P/E about 71.",
+    "Don't add until AI sentiment settles; review if it keeps falling."
+   ],
+   "levels": "52-week range ₹3,008 to ₹5,810."
+  },
+  "SBIN": {
+   "view": "Hold",
+   "reasons": [
+    "India's largest bank and a frequent broker top pick; targets up to about ₹1,305 were set earlier this year.",
+    "PSU banks slightly down today on rate worries.",
+    "A solid long-term holding to sit with."
+   ],
+   "levels": ""
+  },
+  "SONACOMS": {
+   "view": "Hold, wait",
+   "reasons": [
+    "Record Sep quarter: revenue up 35%, profit up 30%, order book ₹25,100 Cr.",
+    "Near its all-time high (₹994) and already above Jefferies' ₹950 target; Motilal Oswal is Neutral at ₹800.",
+    "Good company, but much of the good news is in the price. Don't add more here."
+   ],
+   "levels": "52-week range ₹438 to ₹994."
+  },
+  "UNOMINDA": {
+   "view": "Hold",
+   "reasons": [
+    "Hit an all-time high of ₹1,446 on 3 Dec; sales up about 38% from a year ago.",
+    "Axis Securities: Buy, target ₹1,525.",
+    "Building new plants in Hosur, Maharashtra and Kharkhoda."
+   ],
+   "levels": "52-week range ₹994 to ₹1,457."
+  }
+ },
+ "news": [
+  {
+   "sym": "MARKET",
+   "date": "2026-12-11",
+   "tone": "flat",
+   "title": "Sensex, Nifty recover after weak open as Dow falls 3%",
+   "summary": "Nifty opened lower after the Dow's 1,586-point fall on AI financing worries and the US Fed's hike, then bounced near 25,550. IT and PSU banks lagged.",
+   "source": "Univest",
+   "url": "https://univest.in/blogs/stock-market-today-sensex-nifty-recover-gap-down-dow-crash-december-11-2026"
+  },
+  {
+   "sym": "MARKET",
+   "date": "2026-12-10",
+   "tone": "down",
+   "title": "US Fed raises rates and signals more hikes next year",
+   "summary": "Higher US rates tend to pull foreign money out of Indian stocks, hitting expensive growth names first.",
+   "source": "Univest",
+   "url": "https://univest.in/blogs/stock-market-today-10-december-2026-nifty-sensex-after-fed-hike-asia-relief-rally"
+  },
+  {
+   "sym": "MARKET",
+   "date": "2026-12-11",
+   "tone": "up",
+   "title": "Adani Green signs 25-year deals for 410 MW; MTAR plans ₹1,000 Cr investment",
+   "summary": "TMC Transformers listed at a 9% premium.",
+   "source": "Univest",
+   "url": "https://univest.in/blogs/stock-market-today-sensex-nifty-recover-gap-down-dow-crash-december-11-2026"
+  },
+  {
+   "sym": "UNOMINDA",
+   "date": "2026-12-03",
+   "tone": "up",
+   "title": "Uno Minda, Sona BLW hit all-time highs on strong auto parts demand",
+   "summary": "Uno Minda rose 5% to ₹1,446; Axis target ₹1,525. Industry volumes grew about 20% in the Sep quarter.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/s/2gBUGoJ"
+  },
+  {
+   "sym": "SONACOMS",
+   "date": "2026-12-03",
+   "tone": "up",
+   "title": "Sona BLW hits record high; Jefferies raises target to ₹950",
+   "summary": "Jefferies expects 22–24% yearly revenue and EPS growth to FY29.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/s/2gBUGoJ"
+  },
+  {
+   "sym": "SONACOMS",
+   "date": "2026-10-28",
+   "tone": "up",
+   "title": "Sona Comstar posts record Sep quarter; profit up 30%",
+   "summary": "Revenue ₹1,546 Cr (+35%). Margin dipped to 23% on input costs.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/s/2gA9Fmb"
+  },
+  {
+   "sym": "GVT&D",
+   "date": "2026-11-04",
+   "tone": "up",
+   "title": "GE Vernova T&D wins Power Grid HVDC terminal award",
+   "summary": "6,000 MW ±800 kV HVDC terminal; full project reported near ₹13,000 Cr.",
+   "source": "Exchange filing via Zerodha",
+   "url": "https://zerodha.com/markets/stocks/NSE/GVT&D/"
+  },
+  {
+   "sym": "AFFORDABLE",
+   "date": "2026-11-24",
+   "tone": "up",
+   "title": "Affordable Robotic gets robotic welding line orders",
+   "summary": "Orders from two domestic customers. Sep quarter revenue about ₹40 Cr, up about 55%.",
+   "source": "Exchange filing via Trendlyne",
+   "url": "https://trendlyne.com/equity/AFFORDABLE/stock-page"
+  },
+  {
+   "sym": "CGPOWER",
+   "date": "2026-09-04",
+   "tone": "up",
+   "title": "CG Power rolls out first transformer from new Sehore plant",
+   "summary": "Its chip JV with Renesas began commercial production in July.",
+   "source": "Exchange filing via Zerodha",
+   "url": "https://zerodha.com/markets/stocks/NSE/CGPOWER/"
+  },
+  {
+   "sym": "BEL",
+   "date": "2026-09-17",
+   "tone": "up",
+   "title": "BEL receives orders worth ₹648 Cr",
+   "summary": "Part of a steady stream of defence orders through the year.",
+   "source": "Reuters via Zerodha",
+   "url": "https://zerodha.com/markets/stocks/NSE/BEL/"
+  },
+  {
+   "sym": "NETWEB",
+   "date": "2026-08-25",
+   "tone": "flat",
+   "title": "Netweb raises ₹1,200 Cr through QIP at ₹4,790 a share",
+   "summary": "Money for AI server growth. Today's price is below the QIP price.",
+   "source": "Exchange filing via Zerodha",
+   "url": "https://zerodha.com/markets/stocks/BSE/NETWEB/"
+  },
+  {
+   "sym": "FRACTAL",
+   "date": "2026-08-31",
+   "tone": "flat",
+   "title": "Fractal names Shilpa Kedia as CFO from 19 Oct",
+   "summary": "Follows the previous CFO's resignation.",
+   "source": "Exchange filing via Zerodha",
+   "url": "https://zerodha.com/markets/stocks/NSE/FRACTAL/"
+  }
+ ],
+ "ideas": [
+  {
+   "sym": "APLAPOLLO",
+   "name": "APL Apollo Tubes",
+   "sector": "Steel tubes",
+   "price": 1568,
+   "target": 2100,
+   "broker": "Axis Direct, Buy",
+   "why": "Revised Tata Steel deal avoids heavy debt and dilution; capacity expansion should lift profits.",
+   "risk": "Steel price swings and deal execution.",
+   "asOf": "8 Dec 2026",
+   "url": "https://trendlyne.com/posts/5977924/five-stocks-to-buy-from-analysts-this-week-december-8-2026"
+  },
+  {
+   "sym": "APLLTD",
+   "name": "Alembic Pharma",
+   "sector": "Pharma",
+   "price": 1039,
+   "target": 1318,
+   "broker": "BOB Capital, Buy",
+   "why": "New US FDA approvals and launches should offset falling sales of one cancer drug.",
+   "risk": "US price pressure and FDA inspections.",
+   "asOf": "8 Dec 2026",
+   "url": "https://trendlyne.com/posts/5977924/five-stocks-to-buy-from-analysts-this-week-december-8-2026"
+  },
+  {
+   "sym": "GAIL",
+   "name": "GAIL (India)",
+   "sector": "Natural gas",
+   "price": 201,
+   "target": 250,
+   "broker": "ICICI Securities, Buy",
+   "why": "Rising gas demand and pipeline volumes; new petrochemical and LPG projects.",
+   "risk": "Profit growth may slow in FY28.",
+   "asOf": "8 Dec 2026",
+   "url": "https://trendlyne.com/posts/5977924/five-stocks-to-buy-from-analysts-this-week-december-8-2026"
+  },
+  {
+   "sym": "ENRIN",
+   "name": "Siemens Energy India",
+   "sector": "Power equipment",
+   "price": 3356,
+   "target": 3806,
+   "broker": "Prabhudas Lilladher, Buy",
+   "why": "Strong results, energy transition demand, exports and new capacity.",
+   "risk": "High valuation; overlaps with your GVT&D and CG Power.",
+   "asOf": "8 Dec 2026",
+   "url": "https://trendlyne.com/posts/5977924/five-stocks-to-buy-from-analysts-this-week-december-8-2026"
+  },
+  {
+   "sym": "GABRIEL",
+   "name": "Gabriel India",
+   "sector": "Auto parts",
+   "price": 1518,
+   "target": 1664,
+   "broker": "Motilal Oswal, Buy",
+   "why": "Moving from shock absorbers to a broad auto supplier with new carmaker orders.",
+   "risk": "You already hold two auto parts stocks.",
+   "asOf": "8 Dec 2026",
+   "url": "https://trendlyne.com/posts/5977924/five-stocks-to-buy-from-analysts-this-week-december-8-2026"
+  },
+  {
+   "sym": "FEDERALBNK",
+   "name": "Federal Bank",
+   "sector": "Private bank",
+   "price": 355.9,
+   "target": null,
+   "broker": "Research idea",
+   "why": "Sep quarter profit up 53%; profit has grown every year since FY22.",
+   "risk": "Return on equity (12.6%) trails bigger private banks.",
+   "asOf": "4 Dec 2026",
+   "url": "https://univest.in/blogs/midcap-stocks-to-buy-in-december-2026"
+  },
+  {
+   "sym": "LODHA",
+   "name": "Lodha Developers",
+   "sector": "Real estate",
+   "price": 1244,
+   "target": null,
+   "broker": "Research idea",
+   "why": "Quarterly profit up 28%, return on equity 17%, cheaper than the sector on P/E.",
+   "risk": "Home sales can slow if rates rise.",
+   "asOf": "4 Dec 2026",
+   "url": "https://univest.in/blogs/midcap-stocks-to-buy-in-december-2026"
+  },
+  {
+   "sym": "COFORGE",
+   "name": "Coforge",
+   "sector": "IT services",
+   "price": 2122,
+   "target": null,
+   "broker": "Research idea",
+   "why": "Revenue up 54% on large deals and the Cigniti buy.",
+   "risk": "Expensive (P/E about 45) and IT stocks are weak now.",
+   "asOf": "4 Dec 2026",
+   "url": "https://univest.in/blogs/midcap-stocks-to-buy-in-december-2026"
+  }
+ ]
+}
