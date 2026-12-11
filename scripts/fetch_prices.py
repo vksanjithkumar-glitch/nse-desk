@@ -80,7 +80,7 @@ for sym, tickers in watch["stocks"].items():
             out["stocks"][sym] = old["stocks"][sym]
     time.sleep(0.4)
 
-if not out["stocks"] or all(k in out["errors"][0] for k in [""]) and len(out["errors"]) >= len(watch["stocks"]) + len(watch["indices"]):
+if len(out["errors"]) >= len(watch["stocks"]) + len(watch["indices"]):
     out["updated"] = old.get("updated", out["updated"])  # nothing fetched: keep the old timestamp
 out_path.write_text(json.dumps(out, indent=1, ensure_ascii=False))
 print(f"Updated {len(out['stocks'])} stocks, {len(out['indices'])} indices; {len(out['errors'])} errors")
