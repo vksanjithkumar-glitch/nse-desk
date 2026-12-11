@@ -1,5 +1,5 @@
 {
- "updated": "11 Dec 2026",
+ "updated": "11 Dec 2026, 4:10 PM",
  "names": {
   "AFFORDABLE": "Affordable Robotic & Automation",
   "BEL": "Bharat Electronics",
@@ -53,7 +53,7 @@
    "reasons": [
     "Won a very large Power Grid HVDC project in November (whole project reported near ₹13,000 Cr).",
     "Sep quarter net profit about ₹431 Cr, up strongly from a year ago.",
-    "Fell with power and AI-linked stocks after the Dow's 3% drop. High valuation (P/E about 77) means big swings."
+    "Fell about 4% today while the market rose, as AI and power-equipment stocks stayed weak after the US selloff. High valuation (P/E about 77) means big swings."
    ],
    "levels": "52-week range ₹2,523 to ₹5,650; about 27% below its high."
   },
@@ -95,6 +95,24 @@
   }
  },
  "news": [
+  {
+   "sym": "MARKET",
+   "date": "2026-12-11",
+   "tone": "up",
+   "title": "Market shakes off weak open; Nifty ends about 0.8% higher",
+   "summary": "After a gap-down on the Dow's 3% fall, buying by domestic investors lifted Nifty near 25,920 and Sensex near 84,570 by the afternoon. Banks led; VIX stayed near 15.",
+   "source": "NSE Desk price data",
+   "url": ""
+  },
+  {
+   "sym": "GVT&D",
+   "date": "2026-12-11",
+   "tone": "down",
+   "title": "GE Vernova T&D slips about 4% even as market recovers",
+   "summary": "No company-specific news found. Power-equipment and AI-linked stocks stayed weak after the overnight US selloff hit data-centre related names.",
+   "source": "NSE Desk price data",
+   "url": ""
+  },
   {
    "sym": "MARKET",
    "date": "2026-12-11",
