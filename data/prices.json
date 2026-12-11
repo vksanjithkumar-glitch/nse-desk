@@ -1,91 +1,197 @@
 {
- "updated": "11 Dec 2026, 11:23 AM IST",
+ "updated": "11 Dec 2026, 11:26 AM IST",
  "stocks": {
   "AFFORDABLE": {
-   "price": 211.8,
-   "chgPct": null,
-   "time": "11 Dec, 11:01 AM"
+   "price": 209.0,
+   "prevClose": 211.15,
+   "chgPct": -1.02,
+   "dayHigh": 215.0,
+   "dayLow": 203.0,
+   "time": "11 Dec, 11:26 AM",
+   "ticker": "AFFORDABLE.NS"
   },
   "BEL": {
-   "price": 419,
-   "chgPct": null,
-   "time": "11 Dec, 11:01 AM"
+   "price": 419.0,
+   "prevClose": 418.85,
+   "chgPct": 0.04,
+   "dayHigh": 421.9,
+   "dayLow": 416.6,
+   "time": "11 Dec, 11:26 AM",
+   "ticker": "BEL.NS"
   },
   "CGPOWER": {
-   "price": 786.8,
-   "chgPct": null,
-   "time": "11 Dec, 11:01 AM"
+   "price": 783.5,
+   "prevClose": 804.0,
+   "chgPct": -2.55,
+   "dayHigh": 797.35,
+   "dayLow": 783.15,
+   "time": "11 Dec, 11:26 AM",
+   "ticker": "CGPOWER.NS"
   },
   "FRACTAL": {
-   "price": 852.7,
-   "chgPct": null,
-   "time": "11 Dec, 11:01 AM"
+   "price": 852.0,
+   "prevClose": 855.2,
+   "chgPct": -0.37,
+   "dayHigh": 856.9,
+   "dayLow": 837.4,
+   "time": "11 Dec, 11:26 AM",
+   "ticker": "FRACTAL.NS"
   },
   "GVT&D": {
-   "price": 4139,
-   "chgPct": null,
-   "time": "11 Dec, 11:01 AM"
+   "price": 4099.1,
+   "prevClose": 4317.7,
+   "chgPct": -5.06,
+   "dayHigh": 4200.0,
+   "dayLow": 4096.0,
+   "time": "11 Dec, 11:26 AM",
+   "ticker": "GVT&D.NS"
   },
   "NETWEB": {
-   "price": 4314.9,
-   "chgPct": null,
-   "time": "11 Dec, 11:01 AM"
+   "price": 4288.0,
+   "prevClose": 4385.6,
+   "chgPct": -2.23,
+   "dayHigh": 4355.2,
+   "dayLow": 4243.5,
+   "time": "11 Dec, 11:26 AM",
+   "ticker": "NETWEB.NS"
   },
   "SBIN": {
-   "price": 1124.4,
-   "chgPct": null,
-   "time": "11 Dec, 11:01 AM"
+   "price": 1122.1,
+   "prevClose": 1129.0,
+   "chgPct": -0.61,
+   "dayHigh": 1129.0,
+   "dayLow": 1119.2,
+   "time": "11 Dec, 11:26 AM",
+   "ticker": "SBIN.NS"
   },
   "SONACOMS": {
-   "price": 975.15,
-   "chgPct": null,
-   "time": "11 Dec, 11:01 AM"
+   "price": 979.0,
+   "prevClose": 972.05,
+   "chgPct": 0.71,
+   "dayHigh": 984.4,
+   "dayLow": 964.95,
+   "time": "11 Dec, 11:26 AM",
+   "ticker": "SONACOMS.NS"
   },
   "UNOMINDA": {
-   "price": 1408,
-   "chgPct": null,
-   "time": "11 Dec, 11:01 AM"
+   "price": 1409.9,
+   "prevClose": 1416.7,
+   "chgPct": -0.48,
+   "dayHigh": 1427.0,
+   "dayLow": 1392.1,
+   "time": "11 Dec, 11:26 AM",
+   "ticker": "UNOMINDA.NS"
+  },
+  "APLAPOLLO": {
+   "price": 1607.1,
+   "prevClose": 1607.0,
+   "chgPct": 0.01,
+   "dayHigh": 1615.0,
+   "dayLow": 1593.0,
+   "time": "11 Dec, 11:26 AM",
+   "ticker": "APLAPOLLO.NS"
+  },
+  "APLLTD": {
+   "price": 1036.3,
+   "prevClose": 1007.5,
+   "chgPct": 2.86,
+   "dayHigh": 1043.0,
+   "dayLow": 1005.5,
+   "time": "11 Dec, 11:26 AM",
+   "ticker": "APLLTD.NS"
+  },
+  "GAIL": {
+   "price": 198.88,
+   "prevClose": 201.39,
+   "chgPct": -1.25,
+   "dayHigh": 202.9,
+   "dayLow": 198.75,
+   "time": "11 Dec, 11:26 AM",
+   "ticker": "GAIL.NS"
+  },
+  "ENRIN": {
+   "price": 3351.3,
+   "prevClose": 3406.0,
+   "chgPct": -1.61,
+   "dayHigh": 3407.8,
+   "dayLow": 3333.2,
+   "time": "11 Dec, 11:26 AM",
+   "ticker": "ENRIN.NS"
+  },
+  "GABRIEL": {
+   "price": 1434.3,
+   "prevClose": 1459.9,
+   "chgPct": -1.75,
+   "dayHigh": 1477.4,
+   "dayLow": 1432.2,
+   "time": "11 Dec, 11:26 AM",
+   "ticker": "GABRIEL.NS"
+  },
+  "FEDERALBNK": {
+   "price": 342.55,
+   "prevClose": 352.9,
+   "chgPct": -2.93,
+   "dayHigh": 349.6,
+   "dayLow": 339.95,
+   "time": "11 Dec, 11:26 AM",
+   "ticker": "FEDERALBNK.NS"
+  },
+  "LODHA": {
+   "price": 1164.4,
+   "prevClose": 1171.9,
+   "chgPct": -0.64,
+   "dayHigh": 1171.9,
+   "dayLow": 1147.5,
+   "time": "11 Dec, 11:26 AM",
+   "ticker": "LODHA.NS"
+  },
+  "COFORGE": {
+   "price": 2244.7,
+   "prevClose": 2233.4,
+   "chgPct": 0.51,
+   "dayHigh": 2263.6,
+   "dayLow": 2221.2,
+   "time": "11 Dec, 11:26 AM",
+   "ticker": "COFORGE.NS"
   }
  },
  "indices": {
   "NIFTY 50": {
-   "price": 25665.25,
-   "chgPct": -0.21
+   "price": 25656.5,
+   "prevClose": 25722.45,
+   "chgPct": -0.26,
+   "dayHigh": 25754.45,
+   "dayLow": 25549.9,
+   "time": "11 Dec, 11:26 AM",
+   "ticker": "^NSEI"
   },
   "SENSEX": {
-   "price": 83678.76,
-   "chgPct": -0.19
+   "price": 83647.13,
+   "prevClose": 83968.37,
+   "chgPct": -0.38,
+   "dayHigh": 83969.0,
+   "dayLow": 83317.45,
+   "time": "11 Dec, 11:26 AM",
+   "ticker": "^BSESN"
   },
   "NIFTY BANK": {
-   "price": 63708.55,
-   "chgPct": -0.25
+   "price": 63505.4,
+   "prevClose": 63888.95,
+   "chgPct": -0.6,
+   "dayHigh": 63957.85,
+   "dayLow": 63439.95,
+   "time": "11 Dec, 11:26 AM",
+   "ticker": "^NSEBANK"
   },
   "INDIA VIX": {
-   "price": 15.01,
-   "chgPct": 3.37
+   "price": 14.95,
+   "prevClose": 14.54,
+   "chgPct": 2.84,
+   "dayHigh": 15.39,
+   "dayLow": 14.02,
+   "time": "11 Dec, 11:26 AM",
+   "ticker": "^INDIAVIX"
   }
  },
- "errors": [
-  "NIFTY 50: HTTP Error 429: Too Many Requests",
-  "SENSEX: HTTP Error 429: Too Many Requests",
-  "NIFTY BANK: HTTP Error 429: Too Many Requests",
-  "INDIA VIX: HTTP Error 429: Too Many Requests",
-  "AFFORDABLE (541402.BO): HTTP Error 429: Too Many Requests",
-  "BEL (BEL.NS): HTTP Error 429: Too Many Requests",
-  "CGPOWER (CGPOWER.NS): HTTP Error 429: Too Many Requests",
-  "FRACTAL (FRACTAL.NS): HTTP Error 429: Too Many Requests",
-  "GVT&D (522275.BO): HTTP Error 429: Too Many Requests",
-  "NETWEB (NETWEB.NS): HTTP Error 429: Too Many Requests",
-  "SBIN (SBIN.NS): HTTP Error 429: Too Many Requests",
-  "SONACOMS (SONACOMS.NS): HTTP Error 429: Too Many Requests",
-  "UNOMINDA (UNOMINDA.NS): HTTP Error 429: Too Many Requests",
-  "APLAPOLLO (APLAPOLLO.NS): HTTP Error 429: Too Many Requests",
-  "APLLTD (APLLTD.NS): HTTP Error 429: Too Many Requests",
-  "GAIL (GAIL.NS): HTTP Error 429: Too Many Requests",
-  "ENRIN (ENRIN.NS): HTTP Error 429: Too Many Requests",
-  "GABRIEL (GABRIEL.NS): HTTP Error 429: Too Many Requests",
-  "FEDERALBNK (FEDERALBNK.NS): HTTP Error 429: Too Many Requests",
-  "LODHA (LODHA.NS): HTTP Error 429: Too Many Requests",
-  "COFORGE (COFORGE.NS): HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }
