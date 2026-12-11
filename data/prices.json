@@ -1,5 +1,5 @@
 {
- "updated": "11 Dec 2026, 11:01 AM IST",
+ "updated": "11 Dec 2026, 11:23 AM IST",
  "stocks": {
   "AFFORDABLE": {
    "price": 211.8,
@@ -65,5 +65,27 @@
    "chgPct": 3.37
   }
  },
- "errors": []
+ "errors": [
+  "NIFTY 50: HTTP Error 429: Too Many Requests",
+  "SENSEX: HTTP Error 429: Too Many Requests",
+  "NIFTY BANK: HTTP Error 429: Too Many Requests",
+  "INDIA VIX: HTTP Error 429: Too Many Requests",
+  "AFFORDABLE (541402.BO): HTTP Error 429: Too Many Requests",
+  "BEL (BEL.NS): HTTP Error 429: Too Many Requests",
+  "CGPOWER (CGPOWER.NS): HTTP Error 429: Too Many Requests",
+  "FRACTAL (FRACTAL.NS): HTTP Error 429: Too Many Requests",
+  "GVT&D (522275.BO): HTTP Error 429: Too Many Requests",
+  "NETWEB (NETWEB.NS): HTTP Error 429: Too Many Requests",
+  "SBIN (SBIN.NS): HTTP Error 429: Too Many Requests",
+  "SONACOMS (SONACOMS.NS): HTTP Error 429: Too Many Requests",
+  "UNOMINDA (UNOMINDA.NS): HTTP Error 429: Too Many Requests",
+  "APLAPOLLO (APLAPOLLO.NS): HTTP Error 429: Too Many Requests",
+  "APLLTD (APLLTD.NS): HTTP Error 429: Too Many Requests",
+  "GAIL (GAIL.NS): HTTP Error 429: Too Many Requests",
+  "ENRIN (ENRIN.NS): HTTP Error 429: Too Many Requests",
+  "GABRIEL (GABRIEL.NS): HTTP Error 429: Too Many Requests",
+  "FEDERALBNK (FEDERALBNK.NS): HTTP Error 429: Too Many Requests",
+  "LODHA (LODHA.NS): HTTP Error 429: Too Many Requests",
+  "COFORGE (COFORGE.NS): HTTP Error 429: Too Many Requests"
+ ]
 }
