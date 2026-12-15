@@ -1,5 +1,5 @@
 {
- "updated": "14 Dec 2026, 4:10 PM",
+ "updated": "15 Dec 2026, 4:10 PM",
  "names": {
   "AFFORDABLE": "Affordable Robotic & Automation",
   "BEL": "Bharat Electronics",
@@ -79,10 +79,10 @@
    "view": "Hold, wait",
    "reasons": [
     "Record Sep quarter: revenue up 35%, profit up 30%, order book ₹25,100 Cr.",
-    "Near its all-time high (₹994) and already above Jefferies' ₹950 target; Motilal Oswal is Neutral at ₹800.",
+    "Touched a new high near ₹999 on 15 Dec, already above Jefferies' ₹950 target; Motilal Oswal is Neutral at ₹800.",
     "Good company, but much of the good news is in the price. Don't add more here."
    ],
-   "levels": "52-week range ₹438 to ₹994."
+   "levels": "52-week range ₹438 to about ₹999 (new high)."
   },
   "UNOMINDA": {
    "view": "Hold",
@@ -95,6 +95,33 @@
   }
  },
  "news": [
+  {
+   "sym": "MARKET",
+   "date": "2026-12-15",
+   "tone": "flat",
+   "title": "Nifty ends flat near 25,900; VIX eases below 14.5",
+   "summary": "A quiet session with banks slightly lower. Lower VIX means traders expect calmer moves after last week's US-led selloff.",
+   "source": "NSE Desk price data",
+   "url": ""
+  },
+  {
+   "sym": "AFFORDABLE",
+   "date": "2026-12-15",
+   "tone": "down",
+   "title": "Affordable Robotic gives back about 5%",
+   "summary": "No new company news found. It looks like profit-taking after the stock rose from about ₹209 to ₹225 over the last two sessions. Small caps like this often swing 5% in a day.",
+   "source": "NSE Desk price data",
+   "url": ""
+  },
+  {
+   "sym": "SONACOMS",
+   "date": "2026-12-15",
+   "tone": "up",
+   "title": "Sona BLW touches a new high near ₹999",
+   "summary": "Up about 2% today, now above Jefferies' ₹950 target. Auto parts stocks stay strong; Uno Minda also rose about 2.4%.",
+   "source": "NSE Desk price data",
+   "url": ""
+  },
   {
    "sym": "MARKET",
    "date": "2026-12-14",
