@@ -1,5 +1,5 @@
 {
- "updated": "15 Dec 2026, 4:10 PM",
+ "updated": "16 Dec 2026, 4:10 PM",
  "names": {
   "AFFORDABLE": "Affordable Robotic & Automation",
   "BEL": "Bharat Electronics",
@@ -69,11 +69,11 @@
   "SBIN": {
    "view": "Hold",
    "reasons": [
-    "India's largest bank and a frequent broker top pick; targets up to about ₹1,305 were set earlier this year.",
-    "PSU banks slightly down today on rate worries.",
-    "A solid long-term holding to sit with."
+    "Fell about 4% on 16 Dec with other PSU banks after Maharashtra's farm relief package raised worries about farm loan repayments.",
+    "SBI's Maharashtra farm loans (about ₹33,600 Cr) are a small part of its total lending, so the hit looks smaller than for Bank of Maharashtra or Bank of India.",
+    "You are now about 4% below your buy price. Don't panic-sell on one day's news, but don't add until the selloff settles."
    ],
-   "levels": ""
+   "levels": "Watch whether it holds around ₹1,070. Brokers' 12-month targets earlier this year were up to about ₹1,305."
   },
   "SONACOMS": {
    "view": "Hold, wait",
@@ -95,6 +95,24 @@
   }
  },
  "news": [
+  {
+   "sym": "SBIN",
+   "date": "2026-12-16",
+   "tone": "down",
+   "title": "SBI falls about 4% as PSU banks sell off on Maharashtra farm relief",
+   "summary": "Maharashtra announced a ₹57,557 Cr drought relief package and a ₹69,450 Cr farm power-arrears waiver, raising fears that farm loans won't be repaid. SBI's Maharashtra farm loans are about ₹33,600 Cr, a small slice of its total book. Bank of Maharashtra fell about 12%.",
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/markets/stocks/story/bank-of-maharashtra-boi-central-bank-pnb-union-bank-shares-tumble-up-to-12-heres-why-573664-2026-12-16"
+  },
+  {
+   "sym": "MARKET",
+   "date": "2026-12-16",
+   "tone": "down",
+   "title": "Nifty drops about 1% led by banks and IT",
+   "summary": "Nifty near 25,670 and Sensex near 83,540. Nifty Bank fell about 1.5% on the PSU bank selloff; HCLTech fell over 4%.",
+   "source": "Angel One",
+   "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-16-2026-sun-pharma-and-nestle-gain-while-hcltech-drops-over-4"
+  },
   {
    "sym": "MARKET",
    "date": "2026-12-15",
