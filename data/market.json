@@ -1,5 +1,5 @@
 {
- "updated": "16 Dec 2026, 4:10 PM",
+ "updated": "17 Dec 2026, 4:10 PM",
  "names": {
   "AFFORDABLE": "Affordable Robotic & Automation",
   "BEL": "Bharat Electronics",
@@ -82,7 +82,7 @@
     "Touched a new high near ₹999 on 15 Dec, already above Jefferies' ₹950 target; Motilal Oswal is Neutral at ₹800.",
     "Good company, but much of the good news is in the price. Don't add more here."
    ],
-   "levels": "52-week range ₹438 to about ₹999 (new high)."
+   "levels": "52-week range ₹438 to about ₹1,005 (new high on 17 Dec)."
   },
   "UNOMINDA": {
    "view": "Hold",
@@ -95,6 +95,15 @@
   }
  },
  "news": [
+  {
+   "sym": "MARKET",
+   "date": "2026-12-17",
+   "tone": "flat",
+   "title": "Flat day for Nifty; power stocks bounce",
+   "summary": "Nifty steady near 25,660 and VIX eased to about 14.2. CG Power (+3%), GE Vernova T&D (+2.5%) and Sona BLW (+2.4%, new high above ₹1,000) gained; Uno Minda slipped 2%. SBI recovered slightly after yesterday's fall.",
+   "source": "NSE Desk price data",
+   "url": ""
+  },
   {
    "sym": "SBIN",
    "date": "2026-12-16",
