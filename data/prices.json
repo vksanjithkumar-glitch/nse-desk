@@ -1,5 +1,5 @@
 {
- "updated": "18 Dec 2026, 03:48 PM IST",
+ "updated": "18 Dec 2026, 04:32 PM IST",
  "stocks": {
   "AFFORDABLE": {
    "price": 210.58,
@@ -7,7 +7,7 @@
    "chgPct": 1.92,
    "dayHigh": 216.94,
    "dayLow": 203.55,
-   "time": "18 Dec, 03:49 PM",
+   "time": "18 Dec, 04:32 PM",
    "ticker": "AFFORDABLE.NS"
   },
   "BEL": {
@@ -16,7 +16,7 @@
    "chgPct": -0.84,
    "dayHigh": 424.3,
    "dayLow": 419.1,
-   "time": "18 Dec, 03:49 PM",
+   "time": "18 Dec, 04:32 PM",
    "ticker": "BEL.NS"
   },
   "CGPOWER": {
@@ -25,7 +25,7 @@
    "chgPct": -1.23,
    "dayHigh": 821.0,
    "dayLow": 802.0,
-   "time": "18 Dec, 03:49 PM",
+   "time": "18 Dec, 04:32 PM",
    "ticker": "CGPOWER.NS"
   },
   "FRACTAL": {
@@ -34,7 +34,7 @@
    "chgPct": 2.08,
    "dayHigh": 863.9,
    "dayLow": 841.0,
-   "time": "18 Dec, 03:49 PM",
+   "time": "18 Dec, 04:32 PM",
    "ticker": "FRACTAL.NS"
   },
   "GVT&D": {
@@ -43,7 +43,7 @@
    "chgPct": -1.0,
    "dayHigh": 4329.5,
    "dayLow": 4226.7,
-   "time": "18 Dec, 03:49 PM",
+   "time": "18 Dec, 04:32 PM",
    "ticker": "GVT&D.NS"
   },
   "NETWEB": {
@@ -52,7 +52,7 @@
    "chgPct": 2.64,
    "dayHigh": 4588.0,
    "dayLow": 4465.0,
-   "time": "18 Dec, 03:49 PM",
+   "time": "18 Dec, 04:32 PM",
    "ticker": "NETWEB.NS"
   },
   "SBIN": {
@@ -61,7 +61,7 @@
    "chgPct": 2.47,
    "dayHigh": 1112.0,
    "dayLow": 1075.5,
-   "time": "18 Dec, 03:49 PM",
+   "time": "18 Dec, 04:32 PM",
    "ticker": "SBIN.NS"
   },
   "SONACOMS": {
@@ -70,7 +70,7 @@
    "chgPct": -1.82,
    "dayHigh": 1006.95,
    "dayLow": 984.2,
-   "time": "18 Dec, 03:49 PM",
+   "time": "18 Dec, 04:32 PM",
    "ticker": "SONACOMS.NS"
   },
   "UNOMINDA": {
@@ -79,7 +79,7 @@
    "chgPct": -2.69,
    "dayHigh": 1418.1,
    "dayLow": 1368.0,
-   "time": "18 Dec, 03:49 PM",
+   "time": "18 Dec, 04:32 PM",
    "ticker": "UNOMINDA.NS"
   },
   "APLAPOLLO": {
@@ -88,7 +88,7 @@
    "chgPct": -1.27,
    "dayHigh": 1672.0,
    "dayLow": 1627.1,
-   "time": "18 Dec, 03:49 PM",
+   "time": "18 Dec, 04:32 PM",
    "ticker": "APLAPOLLO.NS"
   },
   "APLLTD": {
@@ -97,7 +97,7 @@
    "chgPct": -0.09,
    "dayHigh": 1132.8,
    "dayLow": 1111.5,
-   "time": "18 Dec, 03:49 PM",
+   "time": "18 Dec, 04:32 PM",
    "ticker": "APLLTD.NS"
   },
   "GAIL": {
@@ -106,7 +106,7 @@
    "chgPct": 1.24,
    "dayHigh": 189.59,
    "dayLow": 185.19,
-   "time": "18 Dec, 03:49 PM",
+   "time": "18 Dec, 04:32 PM",
    "ticker": "GAIL.NS"
   },
   "ENRIN": {
@@ -115,7 +115,7 @@
    "chgPct": -0.32,
    "dayHigh": 3483.0,
    "dayLow": 3421.1,
-   "time": "18 Dec, 03:49 PM",
+   "time": "18 Dec, 04:32 PM",
    "ticker": "ENRIN.NS"
   },
   "GABRIEL": {
@@ -124,7 +124,7 @@
    "chgPct": 0.94,
    "dayHigh": 1542.0,
    "dayLow": 1495.0,
-   "time": "18 Dec, 03:49 PM",
+   "time": "18 Dec, 04:32 PM",
    "ticker": "GABRIEL.NS"
   },
   "FEDERALBNK": {
@@ -133,7 +133,7 @@
    "chgPct": -1.15,
    "dayHigh": 348.25,
    "dayLow": 337.75,
-   "time": "18 Dec, 03:49 PM",
+   "time": "18 Dec, 04:32 PM",
    "ticker": "FEDERALBNK.NS"
   },
   "LODHA": {
@@ -142,7 +142,7 @@
    "chgPct": -0.18,
    "dayHigh": 1245.0,
    "dayLow": 1225.2,
-   "time": "18 Dec, 03:49 PM",
+   "time": "18 Dec, 04:32 PM",
    "ticker": "LODHA.NS"
   },
   "COFORGE": {
@@ -151,7 +151,7 @@
    "chgPct": 3.28,
    "dayHigh": 2330.0,
    "dayLow": 2243.0,
-   "time": "18 Dec, 03:49 PM",
+   "time": "18 Dec, 04:32 PM",
    "ticker": "COFORGE.NS"
   }
  },
@@ -162,16 +162,16 @@
    "chgPct": 0.26,
    "dayHigh": 25819.6,
    "dayLow": 25543.3,
-   "time": "18 Dec, 03:48 PM",
+   "time": "18 Dec, 04:32 PM",
    "ticker": "^NSEI"
   },
   "SENSEX": {
-   "price": 83174.93,
+   "price": 83654.4,
    "prevClose": 83527.41,
-   "chgPct": -0.42,
+   "chgPct": 0.15,
    "dayHigh": 83987.3,
    "dayLow": 83170.22,
-   "time": "18 Dec, 03:48 PM",
+   "time": "18 Dec, 04:32 PM",
    "ticker": "^BSESN"
   },
   "NIFTY BANK": {
@@ -180,7 +180,7 @@
    "chgPct": 0.47,
    "dayHigh": 64037.0,
    "dayLow": 63229.0,
-   "time": "18 Dec, 03:48 PM",
+   "time": "18 Dec, 04:32 PM",
    "ticker": "^NSEBANK"
   },
   "INDIA VIX": {
@@ -189,7 +189,7 @@
    "chgPct": -5.49,
    "dayHigh": 14.44,
    "dayLow": 13.27,
-   "time": "18 Dec, 03:49 PM",
+   "time": "18 Dec, 04:32 PM",
    "ticker": "^INDIAVIX"
   }
  },
