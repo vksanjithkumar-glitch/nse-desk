@@ -1,5 +1,5 @@
 {
- "updated": "21 Dec 2026, 4:10 PM",
+ "updated": "22 Dec 2026, 4:10 PM",
  "names": {
   "AFFORDABLE": "Affordable Robotic & Automation",
   "BEL": "Bharat Electronics",
@@ -13,13 +13,13 @@
  },
  "signals": {
   "AFFORDABLE": {
-   "view": "Hold",
+   "view": "Hold, review",
    "reasons": [
-    "Sep quarter was strong: revenue and profit both up about 55% from a year ago.",
-    "New robotic welding orders on 24 Nov, and promoters raised their stake to 45.7%.",
-    "Small company, so the price swings hard both ways. Now about 6% below your buy price with no bad news found."
+    "Business news is still good: Sep quarter revenue and profit up about 55%, new robotic welding orders in November.",
+    "But the stock has fallen about 14% from its 14 Dec level of ₹225 to near ₹193 in a week, with no news to explain it.",
+    "You are now about 10% below your buy price. Small caps can fall further in a weak market; decide your own stop level and don't add until it steadies."
    ],
-   "levels": "52-week range about ₹120 to ₹239."
+   "levels": "52-week range about ₹120 to ₹239. Watch whether it holds around ₹185–190."
   },
   "BEL": {
    "view": "Hold, add on dips",
@@ -95,6 +95,15 @@
   }
  },
  "news": [
+  {
+   "sym": "MARKET",
+   "date": "2026-12-22",
+   "tone": "down",
+   "title": "Nifty drifts lower for a second day",
+   "summary": "Nifty near 25,465. Power and AI-linked names fell again: GE Vernova T&D −2.5%, Netweb −2%. Affordable Robotic fell another 4% to about ₹193 with no company news.",
+   "source": "NSE Desk price data",
+   "url": ""
+  },
   {
    "sym": "MARKET",
    "date": "2026-12-21",
@@ -371,52 +380,52 @@
    "url": "https://trendlyne.com/posts/5977924/five-stocks-to-buy-from-analysts-this-week-december-8-2026"
   },
   {
-   "sym": "GABRIEL",
-   "name": "Gabriel India",
-   "sector": "Auto parts",
-   "price": 1518,
-   "target": 1664,
+   "sym": "FORTIS",
+   "name": "Fortis Healthcare",
+   "sector": "Hospitals",
+   "price": 882,
+   "target": 1200,
+   "broker": "ICICI Securities, Buy",
+   "why": "Merger with six Gleneagles hospitals adds about 884 beds and ₹2,000 Cr of fresh equity that cuts debt.",
+   "risk": "Merger execution and approval timelines.",
+   "asOf": "15 Dec 2026",
+   "url": "https://trendlyne.com/posts/5984602/five-stocks-to-buy-from-analysts-this-week-december-15-2026"
+  },
+  {
+   "sym": "GLENMARK",
+   "name": "Glenmark Pharma",
+   "sector": "Pharma",
+   "price": 3083,
+   "target": 3700,
    "broker": "Motilal Oswal, Buy",
-   "why": "Moving from shock absorbers to a broad auto supplier with new carmaker orders.",
-   "risk": "You already hold two auto parts stocks.",
-   "asOf": "8 Dec 2026",
-   "url": "https://trendlyne.com/posts/5977924/five-stocks-to-buy-from-analysts-this-week-december-8-2026"
+   "why": "New respiratory and cancer drug launches and good trial results for blood-cancer drug ISB-2001.",
+   "risk": "Drug trial and US regulatory outcomes.",
+   "asOf": "15 Dec 2026",
+   "url": "https://trendlyne.com/posts/5984602/five-stocks-to-buy-from-analysts-this-week-december-15-2026"
   },
   {
-   "sym": "FEDERALBNK",
-   "name": "Federal Bank",
-   "sector": "Private bank",
-   "price": 355.9,
-   "target": null,
-   "broker": "Research idea",
-   "why": "Sep quarter profit up 53%; profit has grown every year since FY22.",
-   "risk": "Return on equity (12.6%) trails bigger private banks.",
-   "asOf": "4 Dec 2026",
-   "url": "https://univest.in/blogs/midcap-stocks-to-buy-in-december-2026"
+   "sym": "TENNIND",
+   "name": "Tenneco Clean Air India",
+   "sector": "Auto parts",
+   "price": 496,
+   "target": 650,
+   "broker": "ICICI Direct, Buy",
+   "why": "About 59% share of truck clean-air systems; stricter emission rules should lift demand.",
+   "risk": "You already hold two auto parts stocks; new listing with short history.",
+   "asOf": "15 Dec 2026",
+   "url": "https://trendlyne.com/posts/5984602/five-stocks-to-buy-from-analysts-this-week-december-15-2026"
   },
   {
-   "sym": "LODHA",
-   "name": "Lodha Developers",
-   "sector": "Real estate",
-   "price": 1244,
-   "target": null,
-   "broker": "Research idea",
-   "why": "Quarterly profit up 28%, return on equity 17%, cheaper than the sector on P/E.",
-   "risk": "Home sales can slow if rates rise.",
-   "asOf": "4 Dec 2026",
-   "url": "https://univest.in/blogs/midcap-stocks-to-buy-in-december-2026"
-  },
-  {
-   "sym": "COFORGE",
-   "name": "Coforge",
-   "sector": "IT services",
-   "price": 2122,
-   "target": null,
-   "broker": "Research idea",
-   "why": "Revenue up 54% on large deals and the Cigniti buy.",
-   "risk": "Expensive (P/E about 45) and IT stocks are weak now.",
-   "asOf": "4 Dec 2026",
-   "url": "https://univest.in/blogs/midcap-stocks-to-buy-in-december-2026"
+   "sym": "INDGN",
+   "name": "Indegene",
+   "sector": "Healthcare services",
+   "price": 700,
+   "target": 790,
+   "broker": "Axis Direct, Buy",
+   "why": "Pharma companies outsourcing more; its AI tools cut document work roughly in half.",
+   "risk": "Smaller upside; IT-services style stocks are weak now.",
+   "asOf": "15 Dec 2026",
+   "url": "https://trendlyne.com/posts/5984602/five-stocks-to-buy-from-analysts-this-week-december-15-2026"
   }
  ]
 }
