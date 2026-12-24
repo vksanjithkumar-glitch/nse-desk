@@ -1,5 +1,5 @@
 {
- "updated": "23 Dec 2026, 4:10 PM",
+ "updated": "24 Dec 2026, 4:10 PM",
  "names": {
   "AFFORDABLE": "Affordable Robotic & Automation",
   "BEL": "Bharat Electronics",
@@ -95,6 +95,15 @@
   }
  },
  "news": [
+  {
+   "sym": "MARKET",
+   "date": "2026-12-24",
+   "tone": "down",
+   "title": "Nifty slips about 0.7% ahead of the Christmas holiday",
+   "summary": "Nifty near 25,280, its lowest close this month. Defence and AI-linked names fell: BEL −2.3%, Netweb −2.5%, GE Vernova T&D and CG Power −1.5%. No company news behind the moves. Markets are shut on 25 Dec.",
+   "source": "NSE Desk price data",
+   "url": ""
+  },
   {
    "sym": "MARKET",
    "date": "2026-12-23",
