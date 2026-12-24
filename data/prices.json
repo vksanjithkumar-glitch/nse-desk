@@ -1,22 +1,22 @@
 {
- "updated": "23 Dec 2026, 04:45 PM IST",
+ "updated": "24 Dec 2026, 09:14 AM IST",
  "stocks": {
   "AFFORDABLE": {
    "price": 191.23,
    "prevClose": 192.98,
    "chgPct": -0.91,
-   "dayHigh": 198.0,
-   "dayLow": 185.85,
-   "time": "23 Dec, 04:45 PM",
+   "dayHigh": 192.0,
+   "dayLow": 192.0,
+   "time": "24 Dec, 09:14 AM",
    "ticker": "AFFORDABLE.NS"
   },
   "BEL": {
    "price": 423.95,
    "prevClose": 425.4,
    "chgPct": -0.34,
-   "dayHigh": 426.75,
-   "dayLow": 418.5,
-   "time": "23 Dec, 04:45 PM",
+   "dayHigh": 424.85,
+   "dayLow": 424.85,
+   "time": "24 Dec, 09:14 AM",
    "ticker": "BEL.NS"
   },
   "CGPOWER": {
@@ -24,145 +24,145 @@
    "prevClose": 789.4,
    "chgPct": 0.08,
    "dayHigh": 792.5,
-   "dayLow": 780.2,
-   "time": "23 Dec, 04:45 PM",
+   "dayLow": 792.5,
+   "time": "24 Dec, 09:14 AM",
    "ticker": "CGPOWER.NS"
   },
   "FRACTAL": {
    "price": 835.4,
    "prevClose": 835.55,
    "chgPct": -0.02,
-   "dayHigh": 847.85,
-   "dayLow": 830.65,
-   "time": "23 Dec, 04:45 PM",
+   "dayHigh": 837.0,
+   "dayLow": 837.0,
+   "time": "24 Dec, 09:14 AM",
    "ticker": "FRACTAL.NS"
   },
   "GVT&D": {
    "price": 4115.0,
    "prevClose": 4130.9,
    "chgPct": -0.38,
-   "dayHigh": 4174.2,
-   "dayLow": 4105.0,
-   "time": "23 Dec, 04:45 PM",
+   "dayHigh": 4132.8,
+   "dayLow": 4132.8,
+   "time": "24 Dec, 09:14 AM",
    "ticker": "GVT&D.NS"
   },
   "NETWEB": {
    "price": 4369.2,
    "prevClose": 4387.3,
    "chgPct": -0.41,
-   "dayHigh": 4429.3,
-   "dayLow": 4351.0,
-   "time": "23 Dec, 04:45 PM",
+   "dayHigh": 4416.0,
+   "dayLow": 4416.0,
+   "time": "24 Dec, 09:14 AM",
    "ticker": "NETWEB.NS"
   },
   "SBIN": {
    "price": 1091.8,
    "prevClose": 1083.9,
    "chgPct": 0.73,
-   "dayHigh": 1091.8,
-   "dayLow": 1078.0,
-   "time": "23 Dec, 04:45 PM",
+   "dayHigh": 1091.7,
+   "dayLow": 1091.7,
+   "time": "24 Dec, 09:14 AM",
    "ticker": "SBIN.NS"
   },
   "SONACOMS": {
    "price": 978.8,
    "prevClose": 966.45,
    "chgPct": 1.28,
-   "dayHigh": 979.0,
-   "dayLow": 961.9,
-   "time": "23 Dec, 04:45 PM",
+   "dayHigh": 975.0,
+   "dayLow": 975.0,
+   "time": "24 Dec, 09:14 AM",
    "ticker": "SONACOMS.NS"
   },
   "UNOMINDA": {
    "price": 1341.2,
    "prevClose": 1342.9,
    "chgPct": -0.13,
-   "dayHigh": 1343.9,
-   "dayLow": 1319.4,
-   "time": "23 Dec, 04:45 PM",
+   "dayHigh": 1341.0,
+   "dayLow": 1341.0,
+   "time": "24 Dec, 09:14 AM",
    "ticker": "UNOMINDA.NS"
   },
   "APLAPOLLO": {
    "price": 1619.0,
    "prevClose": 1616.5,
    "chgPct": 0.15,
-   "dayHigh": 1625.0,
-   "dayLow": 1605.1,
-   "time": "23 Dec, 04:45 PM",
+   "dayHigh": 1611.0,
+   "dayLow": 1611.0,
+   "time": "24 Dec, 09:14 AM",
    "ticker": "APLAPOLLO.NS"
   },
   "APLLTD": {
    "price": 1198.9,
    "prevClose": 1167.9,
    "chgPct": 2.65,
-   "dayHigh": 1201.9,
-   "dayLow": 1155.2,
-   "time": "23 Dec, 04:45 PM",
+   "dayHigh": 1198.9,
+   "dayLow": 1198.9,
+   "time": "24 Dec, 09:14 AM",
    "ticker": "APLLTD.NS"
   },
   "GAIL": {
    "price": 182.7,
    "prevClose": 182.0,
    "chgPct": 0.38,
-   "dayHigh": 183.93,
-   "dayLow": 181.33,
-   "time": "23 Dec, 04:45 PM",
+   "dayHigh": 182.7,
+   "dayLow": 182.7,
+   "time": "24 Dec, 09:14 AM",
    "ticker": "GAIL.NS"
   },
   "ENRIN": {
    "price": 3381.2,
    "prevClose": 3352.0,
    "chgPct": 0.87,
-   "dayHigh": 3404.0,
-   "dayLow": 3325.1,
-   "time": "23 Dec, 04:45 PM",
+   "dayHigh": 3375.0,
+   "dayLow": 3375.0,
+   "time": "24 Dec, 09:14 AM",
    "ticker": "ENRIN.NS"
   },
   "FORTIS": {
    "price": 906.0,
    "prevClose": 878.55,
    "chgPct": 3.12,
-   "dayHigh": 916.95,
-   "dayLow": 871.0,
-   "time": "23 Dec, 04:45 PM",
+   "dayHigh": 905.0,
+   "dayLow": 905.0,
+   "time": "24 Dec, 09:14 AM",
    "ticker": "FORTIS.NS"
   },
   "GLENMARK": {
    "price": 3329.3,
    "prevClose": 3323.0,
    "chgPct": 0.19,
-   "dayHigh": 3348.0,
-   "dayLow": 3301.0,
-   "time": "23 Dec, 04:45 PM",
+   "dayHigh": 3329.3,
+   "dayLow": 3329.3,
+   "time": "24 Dec, 09:14 AM",
    "ticker": "GLENMARK.NS"
   },
   "TENNIND": {
    "price": 462.7,
    "prevClose": 455.5,
    "chgPct": 1.58,
-   "dayHigh": 481.2,
-   "dayLow": 452.05,
-   "time": "23 Dec, 04:45 PM",
+   "dayHigh": 463.6,
+   "dayLow": 463.6,
+   "time": "24 Dec, 09:14 AM",
    "ticker": "TENNIND.NS"
   },
   "INDGN": {
    "price": 724.65,
    "prevClose": 712.15,
    "chgPct": 1.76,
-   "dayHigh": 726.0,
-   "dayLow": 711.15,
-   "time": "23 Dec, 04:45 PM",
+   "dayHigh": 721.15,
+   "dayLow": 721.15,
+   "time": "24 Dec, 09:14 AM",
    "ticker": "INDGN.NS"
   }
  },
  "indices": {
   "NIFTY 50": {
-   "price": 25526.0,
+   "price": 25490.45,
    "prevClose": 25446.15,
-   "chgPct": 0.31,
-   "dayHigh": 25526.0,
-   "dayLow": 25312.4,
-   "time": "23 Dec, 04:45 PM",
+   "chgPct": 0.17,
+   "dayHigh": 25490.45,
+   "dayLow": 25490.45,
+   "time": "24 Dec, 09:14 AM",
    "ticker": "^NSEI"
   },
   "SENSEX": {
@@ -171,16 +171,16 @@
    "chgPct": 0.25,
    "dayHigh": 83070.55,
    "dayLow": 82347.31,
-   "time": "23 Dec, 04:45 PM",
+   "time": "24 Dec, 09:14 AM",
    "ticker": "^BSESN"
   },
   "NIFTY BANK": {
-   "price": 62990.5,
+   "price": 62907.85,
    "prevClose": 62706.5,
-   "chgPct": 0.45,
-   "dayHigh": 63028.0,
-   "dayLow": 62251.2,
-   "time": "23 Dec, 04:45 PM",
+   "chgPct": 0.32,
+   "dayHigh": 62907.85,
+   "dayLow": 62907.85,
+   "time": "24 Dec, 09:14 AM",
    "ticker": "^NSEBANK"
   },
   "INDIA VIX": {
@@ -189,7 +189,7 @@
    "chgPct": -1.95,
    "dayHigh": 13.61,
    "dayLow": 12.98,
-   "time": "23 Dec, 04:45 PM",
+   "time": "24 Dec, 09:14 AM",
    "ticker": "^INDIAVIX"
   }
  },
