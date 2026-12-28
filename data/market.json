@@ -1,5 +1,5 @@
 {
- "updated": "24 Dec 2026, 4:10 PM",
+ "updated": "28 Dec 2026, 4:10 PM",
  "names": {
   "AFFORDABLE": "Affordable Robotic & Automation",
   "BEL": "Bharat Electronics",
@@ -44,7 +44,7 @@
    "reasons": [
     "India's first listed pure-play AI company; Sep quarter sales about ₹956 Cr, profit about ₹81 Cr.",
     "New CFO took charge in October. IT stocks are weak on global AI worries.",
-    "Small position, roughly at your buy price."
+    "Now about 5% below your buy price, falling with other AI-linked stocks. Small position, so no rush either way."
    ],
    "levels": "52-week range ₹696 to ₹1,118."
   },
@@ -62,7 +62,7 @@
    "reasons": [
     "Makes AI servers, so it is directly hit by the current global worry over AI spending.",
     "Raised ₹1,200 Cr in August at ₹4,790 a share, above today's price. P/E about 71.",
-    "Don't add until AI sentiment settles; review if it keeps falling."
+    "Now about 6% below your buy price and still drifting lower with AI stocks. Don't add until AI sentiment settles; review if it keeps falling."
    ],
    "levels": "52-week range ₹3,008 to ₹5,810."
   },
@@ -95,6 +95,15 @@
   }
  },
  "news": [
+  {
+   "sym": "MARKET",
+   "date": "2026-12-28",
+   "tone": "up",
+   "title": "Nifty up 0.5%; auto parts bounce back",
+   "summary": "Uno Minda rose about 4% to ₹1,390 and Sona BLW 3.4% to about ₹1,005, near its high. Netweb (−2%) and Fractal (−2.4%) kept sliding with AI-linked stocks; no company news found.",
+   "source": "NSE Desk price data",
+   "url": ""
+  },
   {
    "sym": "MARKET",
    "date": "2026-12-24",
