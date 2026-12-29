@@ -1,5 +1,5 @@
 {
- "updated": "28 Dec 2026, 4:10 PM",
+ "updated": "29 Dec 2026, 4:10 PM",
  "names": {
   "AFFORDABLE": "Affordable Robotic & Automation",
   "BEL": "Bharat Electronics",
@@ -26,7 +26,7 @@
    "reasons": [
     "Defence PSU with a steady flow of new orders and a large order book.",
     "Sep quarter net profit about ₹1,540 Cr on sales of about ₹7,328 Cr.",
-    "Price is mid-range for the year, so no urgency either way."
+    "Fell to about ₹400 on 29 Dec, around 5% below your buy price and into the ₹380–400 zone where it has found buyers before."
    ],
    "levels": "52-week range ₹355 to ₹473. Dips toward ₹380–400 have been better entry points."
   },
@@ -44,7 +44,7 @@
    "reasons": [
     "India's first listed pure-play AI company; Sep quarter sales about ₹956 Cr, profit about ₹81 Cr.",
     "New CFO took charge in October. IT stocks are weak on global AI worries.",
-    "Now about 5% below your buy price, falling with other AI-linked stocks. Small position, so no rush either way."
+    "Jumped about 6% on 29 Dec and is back slightly above your buy price. Small position, so no rush either way."
    ],
    "levels": "52-week range ₹696 to ₹1,118."
   },
@@ -95,6 +95,33 @@
   }
  },
  "news": [
+  {
+   "sym": "MARKET",
+   "date": "2026-12-29",
+   "tone": "down",
+   "title": "Sensex slips 0.7%; Nifty near 25,275",
+   "summary": "Year-end selling with banks and defence names lower. VIX steady near 13.",
+   "source": "NSE Desk price data",
+   "url": ""
+  },
+  {
+   "sym": "FRACTAL",
+   "date": "2026-12-29",
+   "tone": "up",
+   "title": "Fractal jumps about 6% to near ₹852",
+   "summary": "Bounced back above your buy price after last week's slide. No company announcement found; looks like buying after the dip.",
+   "source": "NSE Desk price data",
+   "url": ""
+  },
+  {
+   "sym": "BEL",
+   "date": "2026-12-29",
+   "tone": "down",
+   "title": "BEL falls about 3% to ₹400",
+   "summary": "Defence stocks were weak. No new BEL order or company news found today.",
+   "source": "NSE Desk price data",
+   "url": ""
+  },
   {
    "sym": "MARKET",
    "date": "2026-12-28",
