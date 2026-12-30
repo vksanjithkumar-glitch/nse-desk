@@ -1,5 +1,5 @@
 {
- "updated": "29 Dec 2026, 4:10 PM",
+ "updated": "30 Dec 2026, 4:10 PM",
  "names": {
   "AFFORDABLE": "Affordable Robotic & Automation",
   "BEL": "Bharat Electronics",
@@ -16,10 +16,10 @@
    "view": "Hold, review",
    "reasons": [
     "Business news is still good: Sep quarter revenue and profit up about 55%, new robotic welding orders in November.",
-    "But the stock has fallen about 14% from its 14 Dec level of ₹225 to near ₹193 in a week, with no news to explain it.",
-    "You are now about 10% below your buy price. Small caps can fall further in a weak market; decide your own stop level and don't add until it steadies."
+    "Kept sliding: down 5% more on 30 Dec to about ₹184, with no company news to explain it.",
+    "Now about 14% below your buy price. Small caps can keep falling in a weak market; decide your own stop level and don't add until it steadies."
    ],
-   "levels": "52-week range about ₹120 to ₹239. Watch whether it holds around ₹185–190."
+   "levels": "52-week range about ₹120 to ₹239. It broke below ₹185–190; next watch ₹175."
   },
   "BEL": {
    "view": "Hold, add on dips",
@@ -31,13 +31,13 @@
    "levels": "52-week range ₹355 to ₹473. Dips toward ₹380–400 have been better entry points."
   },
   "CGPOWER": {
-   "view": "Hold, wait",
+   "view": "Hold, review",
    "reasons": [
     "Business is growing: Sep quarter profit ₹412 Cr vs ₹313 Cr in the June quarter; its chip plant started production in July.",
     "But it is expensive (P/E about 92 vs sector 26), so it falls harder when markets are nervous.",
-    "Wait for the market to calm before buying more."
+    "Fell about 5% on 30 Dec with power-equipment stocks and is now about 10% below your buy price. High valuation means it can fall further in a selloff; don't add yet."
    ],
-   "levels": "52-week range ₹526 to ₹981."
+   "levels": "52-week range ₹526 to ₹981. Now about ₹735, roughly 10% below your buy price."
   },
   "FRACTAL": {
    "view": "Hold",
@@ -49,22 +49,22 @@
    "levels": "52-week range ₹696 to ₹1,118."
   },
   "GVT&D": {
-   "view": "Hold",
+   "view": "Hold, review",
    "reasons": [
     "Won a very large Power Grid HVDC project in November (whole project reported near ₹13,000 Cr).",
     "Sep quarter net profit about ₹431 Cr, up strongly from a year ago.",
-    "Fell about 4% today while the market rose, as AI and power-equipment stocks stayed weak after the US selloff. High valuation (P/E about 77) means big swings."
+    "Fell about 6% on 30 Dec and is down about 11% from your buy price. The order book is strong, but the stock is expensive and the whole power-equipment group is being sold. Decide your own exit level and don't add yet."
    ],
-   "levels": "52-week range ₹2,523 to ₹5,650; about 27% below its high."
+   "levels": "52-week range ₹2,523 to ₹5,650. Now about ₹3,855, roughly 11% below your buy price. Watch ₹3,800."
   },
   "NETWEB": {
-   "view": "Watch closely",
+   "view": "Review",
    "reasons": [
     "Makes AI servers, so it is directly hit by the current global worry over AI spending.",
     "Raised ₹1,200 Cr in August at ₹4,790 a share, above today's price. P/E about 71.",
-    "Now about 6% below your buy price and still drifting lower with AI stocks. Don't add until AI sentiment settles; review if it keeps falling."
+    "Down about 12% from your buy price and still falling with AI stocks. This is the weakest holding right now; think about whether you want to keep this risk."
    ],
-   "levels": "52-week range ₹3,008 to ₹5,810."
+   "levels": "52-week range ₹3,008 to ₹5,810. Now about ₹3,940, roughly 12% below your buy price and well under the ₹4,790 QIP price."
   },
   "SBIN": {
    "view": "Hold",
@@ -95,6 +95,15 @@
   }
  },
  "news": [
+  {
+   "sym": "MARKET",
+   "date": "2026-12-30",
+   "tone": "down",
+   "title": "Power and AI-linked stocks sell off sharply; Nifty near 25,080",
+   "summary": "GE Vernova T&D fell about 6%, CG Power 5%, Netweb 4.6% and Affordable Robotic 5%, while Nifty lost only 0.6%. I could not confirm a single reason today; recent pressure on this group has come from worries that the AI and power-equipment boom is peaking, and from possible easier entry for Chinese equipment makers in Indian tenders.",
+   "source": "NSE Desk price data",
+   "url": ""
+  },
   {
    "sym": "MARKET",
    "date": "2026-12-29",
