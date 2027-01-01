@@ -1,5 +1,5 @@
 {
- "updated": "01 Jan 2027, 04:01 PM IST",
+ "updated": "01 Jan 2027, 04:54 PM IST",
  "stocks": {
   "AFFORDABLE": {
    "price": 182.25,
@@ -7,7 +7,7 @@
    "chgPct": 3.36,
    "dayHigh": 182.8,
    "dayLow": 170.1,
-   "time": "01 Jan, 04:02 PM",
+   "time": "01 Jan, 04:54 PM",
    "ticker": "AFFORDABLE.NS"
   },
   "BEL": {
@@ -16,7 +16,7 @@
    "chgPct": 0.15,
    "dayHigh": 405.95,
    "dayLow": 400.25,
-   "time": "01 Jan, 04:02 PM",
+   "time": "01 Jan, 04:54 PM",
    "ticker": "BEL.NS"
   },
   "CGPOWER": {
@@ -25,7 +25,7 @@
    "chgPct": -1.39,
    "dayHigh": 758.15,
    "dayLow": 749.0,
-   "time": "01 Jan, 04:02 PM",
+   "time": "01 Jan, 04:54 PM",
    "ticker": "CGPOWER.NS"
   },
   "FRACTAL": {
@@ -34,7 +34,7 @@
    "chgPct": -1.27,
    "dayHigh": 850.65,
    "dayLow": 835.5,
-   "time": "01 Jan, 04:02 PM",
+   "time": "01 Jan, 04:54 PM",
    "ticker": "FRACTAL.NS"
   },
   "GVT&D": {
@@ -43,7 +43,7 @@
    "chgPct": -0.25,
    "dayHigh": 3977.0,
    "dayLow": 3900.0,
-   "time": "01 Jan, 04:02 PM",
+   "time": "01 Jan, 04:54 PM",
    "ticker": "GVT&D.NS"
   },
   "NETWEB": {
@@ -52,7 +52,7 @@
    "chgPct": 0.89,
    "dayHigh": 4073.9,
    "dayLow": 3941.0,
-   "time": "01 Jan, 04:02 PM",
+   "time": "01 Jan, 04:54 PM",
    "ticker": "NETWEB.NS"
   },
   "SBIN": {
@@ -61,7 +61,7 @@
    "chgPct": -0.98,
    "dayHigh": 1078.0,
    "dayLow": 1066.3,
-   "time": "01 Jan, 04:02 PM",
+   "time": "01 Jan, 04:54 PM",
    "ticker": "SBIN.NS"
   },
   "SONACOMS": {
@@ -70,7 +70,7 @@
    "chgPct": -0.01,
    "dayHigh": 1037.9,
    "dayLow": 1016.3,
-   "time": "01 Jan, 04:02 PM",
+   "time": "01 Jan, 04:54 PM",
    "ticker": "SONACOMS.NS"
   },
   "UNOMINDA": {
@@ -79,7 +79,7 @@
    "chgPct": -0.46,
    "dayHigh": 1425.9,
    "dayLow": 1391.2,
-   "time": "01 Jan, 04:02 PM",
+   "time": "01 Jan, 04:54 PM",
    "ticker": "UNOMINDA.NS"
   },
   "APLAPOLLO": {
@@ -88,7 +88,7 @@
    "chgPct": -2.23,
    "dayHigh": 1568.5,
    "dayLow": 1533.0,
-   "time": "01 Jan, 04:02 PM",
+   "time": "01 Jan, 04:54 PM",
    "ticker": "APLAPOLLO.NS"
   },
   "APLLTD": {
@@ -97,7 +97,7 @@
    "chgPct": 2.78,
    "dayHigh": 1189.5,
    "dayLow": 1122.3,
-   "time": "01 Jan, 04:02 PM",
+   "time": "01 Jan, 04:54 PM",
    "ticker": "APLLTD.NS"
   },
   "GAIL": {
@@ -106,7 +106,7 @@
    "chgPct": -1.26,
    "dayHigh": 181.99,
    "dayLow": 178.53,
-   "time": "01 Jan, 04:02 PM",
+   "time": "01 Jan, 04:54 PM",
    "ticker": "GAIL.NS"
   },
   "ENRIN": {
@@ -115,7 +115,7 @@
    "chgPct": 0.14,
    "dayHigh": 3349.6,
    "dayLow": 3284.2,
-   "time": "01 Jan, 04:02 PM",
+   "time": "01 Jan, 04:54 PM",
    "ticker": "ENRIN.NS"
   },
   "FORTIS": {
@@ -124,7 +124,7 @@
    "chgPct": 0.57,
    "dayHigh": 917.7,
    "dayLow": 902.0,
-   "time": "01 Jan, 04:02 PM",
+   "time": "01 Jan, 04:54 PM",
    "ticker": "FORTIS.NS"
   },
   "GLENMARK": {
@@ -133,7 +133,7 @@
    "chgPct": 0.59,
    "dayHigh": 3387.3,
    "dayLow": 3309.8,
-   "time": "01 Jan, 04:02 PM",
+   "time": "01 Jan, 04:54 PM",
    "ticker": "GLENMARK.NS"
   },
   "TENNIND": {
@@ -142,7 +142,7 @@
    "chgPct": -1.2,
    "dayHigh": 524.0,
    "dayLow": 508.1,
-   "time": "01 Jan, 04:02 PM",
+   "time": "01 Jan, 04:54 PM",
    "ticker": "TENNIND.NS"
   },
   "INDGN": {
@@ -151,7 +151,7 @@
    "chgPct": -0.18,
    "dayHigh": 718.8,
    "dayLow": 705.1,
-   "time": "01 Jan, 04:02 PM",
+   "time": "01 Jan, 04:54 PM",
    "ticker": "INDGN.NS"
   }
  },
@@ -162,7 +162,7 @@
    "chgPct": 0.07,
    "dayHigh": 25339.95,
    "dayLow": 25138.8,
-   "time": "01 Jan, 04:01 PM",
+   "time": "01 Jan, 04:54 PM",
    "ticker": "^NSEI"
   },
   "SENSEX": {
@@ -171,7 +171,7 @@
    "chgPct": 0.05,
    "dayHigh": 82373.7,
    "dayLow": 81782.66,
-   "time": "01 Jan, 04:02 PM",
+   "time": "01 Jan, 04:54 PM",
    "ticker": "^BSESN"
   },
   "NIFTY BANK": {
@@ -180,7 +180,7 @@
    "chgPct": 0.0,
    "dayHigh": 63005.0,
    "dayLow": 62404.15,
-   "time": "01 Jan, 04:02 PM",
+   "time": "01 Jan, 04:54 PM",
    "ticker": "^NSEBANK"
   },
   "INDIA VIX": {
@@ -189,7 +189,7 @@
    "chgPct": -0.45,
    "dayHigh": 13.73,
    "dayLow": 13.02,
-   "time": "01 Jan, 04:02 PM",
+   "time": "01 Jan, 04:54 PM",
    "ticker": "^INDIAVIX"
   }
  },
